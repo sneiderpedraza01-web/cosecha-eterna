@@ -1,0 +1,20 @@
+COSECHA ETERNA - PAQUETE PWA
+
+Contenido:
+- index.html: aplicación web en español.
+- manifest.webmanifest: configuración para instalar en Android.
+- service-worker.js: caché para uso sin conexión tras la primera visita.
+- icon.svg: icono de la aplicación.
+
+INSTALACIÓN EN ANDROID
+1. Publica todos los archivos de esta carpeta en un sitio que use HTTPS.
+2. Abre la dirección en Google Chrome desde tu Android.
+3. Abre el menú ⋮ y elige «Instalar aplicación» o «Añadir a pantalla de inicio».
+4. Abre Cosecha Eterna desde el nuevo icono.
+
+IMPORTANTE
+- Esta entrega es una PWA preparada, no un APK.
+- Para que Chrome permita la instalación PWA, la web debe estar servida por HTTPS (o localhost para pruebas).
+- El progreso se guarda en el almacenamiento local del navegador/dispositivo. No borres los datos del sitio si quieres conservarlo.
+- Usa «Exportar progreso» periódicamente para tener una copia de seguridad JSON.
+- La lista publicada conserva la discrepancia detectada: la guía declara 579 almas, pero el listado de nombres contiene 580 registros, más la prueba final del Kralamar Gigante. Debe contrastarse con el diario del juego.
